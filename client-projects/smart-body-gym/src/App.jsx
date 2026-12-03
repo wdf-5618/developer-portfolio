@@ -266,7 +266,7 @@ function App() {
           <div className="section-heading">
             <span className="eyebrow">MOVE WITH INTENTION</span>
             <h2>Find the work<br />that moves you forward.</h2>
-            <p>Ask the team which sessions, equipment and coaching options are currently available.</p>
+            <p>Ask the team which sessions, equipment and coaching options are currently available. These programme labels are enquiry categories, not a published class timetable.</p>
           </div>
           <div className="programme-grid">
             {gym.programmes.map((item) => <ProgrammeCard key={item.number} item={item} />)}

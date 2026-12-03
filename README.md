@@ -1,6 +1,6 @@
 # Developer Portfolio
 
-A personal portfolio website for **THET PAING SOE**, built with plain HTML, CSS, and JavaScript. This repository contains the portfolio website only. Each practical application is maintained in its own repository.
+A personal portfolio website for **THET PAING SOE**, built with plain HTML, CSS, and JavaScript. Most practical applications are maintained in their own repositories. Three business-specific frontend builds are grouped under `client-projects/` in this repository on a review branch.
 
 **Live portfolio:** [Open the portfolio](https://developer-portfolio-gilt-theta.vercel.app)
 
@@ -50,6 +50,18 @@ A monthly income-and-expense tracker with transaction management, category filte
 Repository: [wdf-5618/shiftboard-lite](https://github.com/wdf-5618/shiftboard-lite) · [Live demo](https://shiftboard-lite.vercel.app/)
 
 A weekly staff-scheduling workspace built with React and Tailwind CSS. It uses Supabase Auth and PostgreSQL for private per-account workspaces, staff rosters, and shifts, with row-level security and database-side overlapping-shift validation.
+
+## Client website builds
+
+Three business-specific React/Vite frontends are being developed in separate folders under `client-projects/`. They reuse patterns from ServiceSlot, HelpDesk Lite, QuickQuote, and FeedbackPulse, but each has its own design and customer journey.
+
+- **Aung Myint Mo Private High School** — school information architecture, learning approach, admissions FAQ, and an admissions enquiry flow. Source: [client-projects/aung-myint-mo-school](client-projects/aung-myint-mo-school/).
+- **Smart Body Gym** — training programme enquiry, membership options, FAQs, and a membership/contact flow. Source: [client-projects/smart-body-gym](client-projects/smart-body-gym/).
+- **Jamy Cafe Shop** — cafe story, data-driven menu structure, visit information, and visit/order enquiry flow. The public menu stays empty until real menu items and prices are confirmed. Source: [client-projects/jamy-cafe-shop](client-projects/jamy-cafe-shop/).
+
+These are **private review builds**, not launched client sites. Vercel SSO protection and noindex are enabled. The frontend builds are deployed, but no contact/enquiry endpoint is configured, so forms explicitly do not claim to send or accept requests yet. Official business details, approved photos, rates, menus, schedules, and other owner-specific content must be verified before public release.
+
+See [client-projects/README.md](client-projects/README.md) for the per-site scope and owner verification checklist.
 
 ## About me
 
