@@ -134,7 +134,7 @@ function EnquiryForm() {
           "Class / level: " + payload.classInterest,
           "Preferred contact: " + payload.preferredContact,
           "Message: " + (payload.message || "None"),
-        ].join("\\n");
+        ].join("\n");
         setDraft(message);
         setStatus({
           kind: "notice",
